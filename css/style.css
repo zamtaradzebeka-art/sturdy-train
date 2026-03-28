@@ -30,13 +30,16 @@ header nav {
   font-size: 14px;
   font-weight: 400;
   line-height: 140%;
+  color: rgba(255, 255, 255, 1);
+}
+.headerr--a {
+  color: #ffffff;
+  opacity: 80%;
 }
 header figure {
   margin: 0 15px;
 }
-nav a {
-  color: rgba(255, 255, 255, 1);
-  opacity: 80%;
+.hero--nav {
 }
 .logo {
   color: rgba(255, 255, 255, 1);
@@ -45,7 +48,7 @@ nav a {
 .underline {
   text-decoration: 1px underline rgba(255, 255, 255, 1);
   font-weight: 500;
-  opacity: 100%;
+  opacity: 200%;
   color: rgba(255, 255, 255, 1);
 }
 .text {
@@ -119,7 +122,7 @@ li {
   width: 407px;
   height: 233px;
 }
-h2 {
+.second--h2 {
   width: 380px;
   font-size: 24px;
   font-weight: 700;
@@ -161,4 +164,195 @@ h2 {
 }
 .second--img img {
   width: 100%;
+}
+.community {
+  width: 1600px;
+  height: 504px;
+  display: flex;
+  background-color: rgba(245, 246, 247, 1);
+}
+.community--images {
+  width: 894px;
+  height: 244px;
+}
+.community--fig {
+  display: flex;
+  width: 894px;
+  height: 244px;
+  gap: 30px;
+  overflow: hidden;
+}
+.community--images img {
+  width: 100%;
+  height: auto;
+}
+.community--numbers {
+  margin-top: 84px;
+  margin-bottom: 22px;
+  padding-left: 542px;
+}
+.community--numbers span {
+  font-size: 18px;
+}
+.community--info {
+  margin-top: 175px;
+  margin-left: 269px;
+  margin-right: 139px;
+}
+.community--h2 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  letter-spacing: 2.4px;
+  font-weight: 500;
+  color: rgba(55, 55, 55, 1);
+  font-family: "Roboto", sans-serif;
+  text-transform: uppercase;
+}
+.community--p {
+  font-size: 14px;
+  width: 298px;
+  height: 80px;
+  color: rgba(55, 55, 55, 1);
+  font-family: "Roboto", sans-serif;
+  opacity: 90%;
+}
+.first-line {
+  padding: 0 10px 0 10px;
+}
+.second-line {
+  padding: 0 5px 0 5px;
+}
+.last--line {
+  padding: 80px;
+}
+.info--fig {
+  width: 45px;
+  height: 45px;
+  margin-left: 127px;
+  margin-bottom: 20px;
+}
+.info--fig img {
+  width: auto;
+}
+.regist {
+  position: relative;
+  margin-top: 150px;
+  width: 1600px;
+  height: 524px;
+  overflow: hidden;
+}
+.regist--fig {
+  position: absolute;
+  width: 1920px;
+  height: 1281px;
+  filter: brightness(50%);
+}
+.regist--fig img {
+  position: absolute;
+  top: -615px;
+  width: 100%;
+}
+.regist--div {
+  position: absolute;
+  z-index: 1;
+  width: 410px;
+  margin-top: 200px;
+  margin-left: 597px;
+}
+.regist--h2 {
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 30px;
+}
+.regist--form input {
+  width: 406px;
+}
+#email {
+  width: 340px;
+  height: 46px;
+}
+.regist--btn {
+  background-color: rgba(0, 175, 219, 1);
+  color: rgba(255, 255, 255, 1);
+  width: 66px;
+  height: 46px;
+}
+.download {
+  width: 1600px;
+  height: 464px;
+  background-color: rgba(245, 246, 247, 1);
+}
+.download--h2 {
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 1px;
+  font-family: "Roboto", sans-serif;
+  color: rgba(55, 55, 55, 1);
+  padding-top: 120px;
+  margin-left: 675px;
+  margin-bottom: 20px;
+}
+.download--p {
+  width: 490px;
+  margin: auto;
+}
+.download--span {
+  padding-left: 80px;
+}
+.download--links {
+  display: flex;
+  width: 500px;
+  margin: 30px auto;
+}
+.store {
+  font-weight: 700;
+  font-size: 12px;
+  width: 127px;
+  height: 46px;
+  background-color: rgba(0, 175, 219, 1);
+  color: rgba(255, 255, 255, 1);
+  text-transform: uppercase;
+  font-family: "Roboto", sans-serif;
+  border: none;
+  padding: 15px 18px;
+}
+.download .mrg {
+  margin-right: 30px;
+}
+.dwn-btn {
+  background-color: rgba(0, 156, 194, 1);
+  height: 46px;
+}
+.mrg {
+  padding: 15px 18px;
+  overflow: hidden;
+  color: #ffffff;
+}
+footer {
+  display: flex;
+  padding-top: 73px;
+  width: 1600px;
+  height: 185px;
+  background-color: #000000;
+  justify-content: space-around;
+}
+.footer-a {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+  color: #ffffff;
+}
+.footer-p {
+  color: #818181;
+  font-size: 14px;
+  font-weight: 400;
+}
+.footer-nav {
+  display: flex;
+  gap: 40px;
 }

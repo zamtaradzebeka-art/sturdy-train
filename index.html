@@ -10,6 +10,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com" />
     <!--Roboto-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,12 +24,14 @@
     <article class="intro">
       <div class="hero font">
         <header>
-          <nav>
-            <a href="#" class="underline">About</a><a href="#">Syllabus</a>
+          <nav class="hero--nav">
+            <a href="#" class="underline">About</a
+            ><a href="#" class="headerr--a">Syllabus</a>
             <figure>
               <img src="./img/Vector.png" alt="WEBDEV logo" />
             </figure>
-            <a href="#">Project</a><a href="#">FAQ</a>
+            <a href="#" class="headerr--a">Project</a
+            ><a href="#" class="headerr--a">FAQ</a>
           </nav>
         </header>
         <figure class="background">
@@ -56,10 +59,12 @@
         </div>
       </div>
     </article>
+    <!--second page-->
+
     <article class="second">
       <div class="smart--text">
         <div class="second--text">
-          <h2>Rappresent your idea with a smart Design</h2>
+          <h2 class="second--h2">Rappresent your idea with a smart Design</h2>
           <p class="second--p">
             Tasks accompanying and related to programming include: testing,
             debugging, source code maintenance,
@@ -76,5 +81,95 @@
         </figure>
       </div>
     </article>
+
+    <!--third page-->
+
+    <article class="community">
+      <div class="community--info">
+        <figure class="info--fig">
+          <img src="./img/userpic.png" alt="userpic" />
+        </figure>
+        <h2 class="community--h2">our community</h2>
+        <p class="community--p">
+          <span class="first-line"
+            >A hacker is any skilled computer expert that
+          </span>
+          <span class="second-line"
+            >uses their technical knowledge to overcome a</span
+          >
+          problem, but it can also mean a security hacker
+          <span class="last--line">in common language </span>
+        </p>
+      </div>
+      <div class="community--images">
+        <div class="community--numbers">
+          <i class="fa-solid fa-less-than"></i> <span> 1/5</span>
+          <i class="fa-solid fa-greater-than"></i>
+        </div>
+        <figure class="community--fig">
+          <img src="./img/screens.png" alt="three screen" /><img
+            src="./img/laptop.jpg"
+            alt="typing in laptop in car"
+          /><img src="./img/half.jpg" alt="working on a project" />
+        </figure>
+      </div>
+    </article>
+    <!--foruth page-->
+    <section class="regist">
+      <figure class="regist--fig">
+        <img src="./img/coding.jpg" alt="typing codes" />
+      </figure>
+      <div class="regist--div">
+        <h2 class="regist--h2">sign up for our newsletter</h2>
+        <form class="regist-form">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="    E-mail"
+            required
+          />
+          <button type="submit" class="regist--btn">
+            <i class="fas fa-check-circle"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!--download-->
+    <section class="download">
+      <h2 class="download--h2">Download the App</h2>
+      <p class="download--p">
+        Machine code was the language of early programs, written in the
+        instruction
+        <span class="download--span"
+          >set of the particular machine, often in binary notation.</span
+        >
+      </p>
+      <div class="download--links">
+        <button class="apple store">apple store</button>
+        <div class="dwn-btn mrg">
+          <i class="fa-brands fa-apple dwn-btn"></i>
+        </div>
+        <button class="android store">Play Market</button>
+        <div class="dwn-btn mrg">
+          <i class="fa-brands fa-android"></i>
+        </div>
+      </div>
+    </section>
+
+    <!--footer-->
+
+    <footer>
+      <nav class="footer-nav">
+        <a href="#" class="footer-a">Credits</a>
+        <a href="#" class="footer-a">Privacy</a>
+        <a href="#" class="footer-a">Our teams</a>
+      </nav>
+      <figure>
+        <img src="./img/Vector.png" alt="Vector" />
+      </figure>
+      <p class="footer-p">by TonYem for RSS at 2020</p>
+    </footer>
   </body>
 </html>
